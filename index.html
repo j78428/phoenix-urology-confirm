@@ -88,6 +88,7 @@ button{font-size:20px;} .steps li{margin:10px 0;}
 .back{margin-top:12px;background:#fff;color:var(--teal);border:1.5px solid var(--teal2);font-size:18px;padding:11px;}
 .back[hidden]{display:none;}
 .flash{animation:fl 1.8s ease-out;} @keyframes fl{0%,50%{box-shadow:0 0 0 5px #F2A65A;}100%{box-shadow:0 0 0 5px transparent;}}
+.to{display:block;font-size:17px;font-weight:400;color:#5b3a12;} .diff p{margin:10px 0 0;font-size:18px;} .dl{display:inline-block;background:#E3F0F2;color:#0F5C6E;border-radius:6px;padding:1px 9px;margin-right:8px;}
 .big{display:none;}
 .bar{position:fixed;left:0;right:0;bottom:0;background:#0F5C6E;color:#fff;z-index:9;padding:10px 16px calc(10px + env(safe-area-inset-bottom));}
 .bar div{max-width:608px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:19px;font-weight:600;}
@@ -107,36 +108,29 @@ button{font-size:20px;} .steps li{margin:10px 0;}
 <p>這是網站的規劃，麻煩您幫我們看一下，只要三個步驟：</p>
 <ol class="steps">
 <li>看看下面的<b>網站架構圖</b></li>
-<li>回答 <b>5 個問題</b></li>
+<li>回答 <b>4 個問題</b></li>
 <li>按按鈕產生一段文字，<b>複製貼到 LINE 群組</b></li>
 </ol>
 <button type="button" class="secondary" data-go="1">先回答問題，直接到第 1 題</button>
 
 <h2>網站架構圖</h2>
-<p>首頁加上 12 個內頁，共 13 頁。泌尿部網站上已經有的資料，我們會直接搬過來。</p>
-<ul class="legend">
-<li><span class="tag">新增</span>報價單上沒有，這次加進來的</li>
-<li><span class="tag adj">調整</span>跟報價單不一樣的</li>
-<li><span class="tag ext">外部連結</span>點了會開到其他網站</li>
-<li><span class="tag q0">架構圖沒有</span>您之前提供的架構圖沒有，報價單有列的</li>
-</ul>
-<a class="big" href="tree.png"><img src="tree.png" loading="lazy" alt="網站架構圖：首頁與 12 個內頁"><span>點圖片可以放大</span></a>
+<p>照您之前提供的架構圖整理，名稱都用您原本的名稱。</p>
+<div class="card diff"><b>跟昨天的版本不一樣的地方</b><p><b class="dl">名稱</b>都改用您架構圖上的名稱，例如「泌尿醫訊」改成「民眾衛教」。</p><p><b class="dl">加進來</b>秘書處、媒體報導、感謝名錄。您的架構圖有，昨天的版本沒有。</p><p><b class="dl">先拿掉</b>醫療團隊、檢查室簡介、專業醫訊、線上申請表單等。您的架構圖沒有，但報價單有列，之後再跟您討論。</p></div>
+<a class="big" href="tree.png"><img src="tree.png" loading="lazy" alt="網站架構圖"><span>點圖片可以放大</span></a>
 <div class="tree">
-<section class="br home"><h3><span class="no">01</span>首頁</h3><ul class="kids"><li><span>兩個入口</span><small>我是民眾／我是醫療專業人員</small></li><li><span>最新消息</span></li><li><span>常用功能按鈕</span></li><li><span>節日提醒</span></li><li><span>基金會回顧影片</span><i class="tag">新增</i></li></ul><details class="more"><summary>看詳細說明</summary><div class="det"><ul><li>兩個入口：「我是民眾」連到民眾衛教，「我是醫療專業人員」連到專業醫訊</li><li>最新消息</li><li>常用功能按鈕（例如找醫師、線上掛號、捐款）</li><li>節日提醒：三八婦女節、八八節、59 無酒日、重陽節</li><li>基金會回顧影片<span class="tag">新增</span></li></ul><div class="src"><span class="sh">看泌尿部網站上的內容：</span><br><a href="https://urology.hosp.ncku.edu.tw/p/405-1088-258546,c30070.php">基金會回顧（影片）</a></div></div></details></section>
-<section class="br"><h3><span class="no">02</span>本會簡介</h3><ul class="kids"><li><span>董事長的話</span></li><li><span>歷史沿革</span></li><li><span>組織章程</span></li><li><span>董事名錄</span></li><li><span>宗旨與業務</span><i class="tag">新增</i></li></ul><button type="button" class="askb" data-go="1"><span>想請問您<br><b>第 1 題：董事長的話，手邊有嗎？</b></span><em>點我回答</em></button><button type="button" class="askb" data-go="2"><span>想請問您<br><b>第 2 題：歷史沿革、組織章程，手邊有嗎？</b></span><em>點我回答</em></button><details class="more"><summary>看詳細說明</summary><div class="det"><ul><li>基金會宗旨與業務<span class="tag">新增</span></li><li>董事名錄</li><li>董事長的話</li><li>歷史沿革</li><li>組織章程（可下載）</li></ul><div class="src"><span class="sh">看泌尿部網站上的內容：</span><br><a href="https://urology.hosp.ncku.edu.tw/p/405-1088-258545,c30070.php">鳳凰泌尿基金會簡介</a></div></div></details></section>
-<section class="br"><h3><span class="no">03</span>最新消息</h3><ul class="kids"><li><span>公告</span></li><li><span>活動訊息</span></li></ul><details class="more"><summary>看詳細說明</summary><div class="det"><ul><li>基金會的公告與活動訊息，之後基金會可以自己新增</li></ul><div class="src"><span class="sh">看泌尿部網站上的內容：</span><br><a href="https://urology.hosp.ncku.edu.tw/p/403-1088-251-1.php">最新消息</a></div></div></details></section>
-<section class="br"><h3><span class="no">04</span>泌尿醫訊（鳳凰醫訊）</h3><ul class="kids"><li><span>民眾衛教</span><small>文章形式</small></li><li><span>專業醫訊</span><small>文章形式</small></li><li><span>影片專區</span><i class="tag">新增</i></li></ul><details class="more"><summary>看詳細說明</summary><div class="det"><ul><li>民眾衛教</li><li>專業醫訊</li><li>影片專區：目前有 3 支成大醫院的衛教影片<span class="tag">新增</span></li><li>可以搜尋、照分類和日期找文章</li><li>這次做好頁面和上架功能；要放哪些醫訊，由基金會決定並自己在後台上架</li></ul><div class="src"><span class="sh">看泌尿部網站上的內容：</span><br><a href="https://urology.hosp.ncku.edu.tw/p/403-1088-256-1.php">影片專區</a><br><a href="https://urology.hosp.ncku.edu.tw/p/412-1088-23730.php">衛教園地</a><br><a href="https://urology.hosp.ncku.edu.tw/p/404-1088-258540.php">鳳凰醫訊（舊 PDF，這次不搬）</a></div></div></details></section>
-<section class="br"><h3><span class="no">05</span>獎助學金專區</h3><ul class="kids"><li><span>申請辦法</span></li><li><span>住院醫師論文獎助金申請書</span></li><li><span>醫學院學生獎學金申請書</span></li><li><span>歷年獲獎名單</span></li><li><span>線上申請表單</span></li></ul><details class="more"><summary>看詳細說明</summary><div class="det"><ul><li>申請辦法</li><li>申請書下載：住院醫師論文獎助金、醫學院學生獎學金</li><li>歷年獲獎名單（113、114 年度）</li><li>線上申請表單</li></ul><div class="src"><span class="sh">看泌尿部網站上的內容：</span><br><a href="https://urology.hosp.ncku.edu.tw/p/405-1088-258541,c30070.php">楊金城紀念泌尿科學研究獎助學金</a></div></div></details></section>
-<section class="br"><h3><span class="no">06、07</span>活動照片</h3><ul class="kids"><li><span>活動列表</span></li><li><span>活動相簿</span><small>每個活動一頁</small></li></ul><details class="more"><summary>看詳細說明</summary><div class="det"><ul><li>活動照片列表，點進去可以看每個活動的完整相簿</li></ul><div class="src"><span class="sh">看泌尿部網站上的內容：</span><br><a href="https://urology.hosp.ncku.edu.tw/p/412-1088-31639.php">活動照片（目前 1 本：2024 年忘年會）</a></div></div></details></section>
-<section class="br"><h3><span class="no">08</span>相關資源</h3><ul class="kids"><li><span>醫療院所</span><small>成大泌尿部網站、成大醫院網路掛號、科部介紹</small><i class="tag">新增</i><i class="tag ext">外部連結</i></li><li><span>合作單位</span><small>台灣泌尿科醫學會、醫學會衛教手冊</small><i class="tag">新增</i><i class="tag ext">外部連結</i></li><li><span>社群平台</span><small>基金會 Facebook</small><i class="tag ext">外部連結</i></li></ul><button type="button" class="askb" data-go="5"><span>想請問您<br><b>第 5 題：要放基金會的 Facebook 連結嗎？</b></span><em>點我回答</em></button><details class="more"><summary>看詳細說明</summary><div class="det"><div class="orig">這一頁在基金會網站裡，頁面上放的是連到其他網站的按鈕。</div><ul><li>醫療院所：成大泌尿部網站、成大醫院網路掛號、泌尿部的科部介紹<span class="tag">新增</span><span class="tag ext">外部連結</span></li><li>合作單位：台灣泌尿科醫學會、醫學會衛教手冊<span class="tag">新增</span><span class="tag ext">外部連結</span></li><li>社群平台：基金會 Facebook<span class="tag ext">外部連結</span></li></ul><div class="src"><span class="sh">按鈕會連到：</span><br><a href="https://urology.hosp.ncku.edu.tw/index.php">成大泌尿部網站</a><br><a href="https://urology.hosp.ncku.edu.tw/p/412-1088-29579.php">科部介紹</a><br><a href="https://tandem.hosp.ncku.edu.tw/Tandem/">網路掛號</a><br><a href="http://www.tua.org.tw/tua/index.php/tw/">台灣泌尿科醫學會</a><br><a href="https://www.tua.org.tw/tua/tw/download/publications">衛教手冊</a><br><a href="https://www.facebook.com/profile.php?id=100010470218413">鳳凰泌尿基金會 Facebook</a></div></div></details></section>
-<section class="br"><h3><span class="no">09</span>捐款方式</h3><ul class="kids"><li><span>捐款帳戶與匯款說明</span></li><li><span>捐款聯繫表單</span></li></ul><details class="more"><summary>看詳細說明</summary><div class="det"><ul><li>捐款帳戶與匯款說明</li><li>捐款聯繫表單</li></ul><div class="src"><span class="sh">看泌尿部網站上的內容：</span><br><a href="https://urology.hosp.ncku.edu.tw/p/405-1088-258545,c30070.php">鳳凰泌尿基金會簡介（捐款資訊）</a></div></div></details></section>
-<section class="br"><h3><span class="no">10</span>聯絡我們</h3><ul class="kids"><li><span>地址、電話、Email</span></li><li><span>線上諮詢表單</span></li><li><span>Facebook</span><i class="tag ext">外部連結</i></li><li><span>門診聯絡方式</span><i class="tag">新增</i></li><li><span>交通資訊</span><i class="tag">新增</i></li></ul><button type="button" class="askb" data-go="3"><span>想請問您<br><b>第 3 題：要放哪個地址、電話、Email？</b></span><em>點我回答</em></button><button type="button" class="askb" data-go="5"><span>想請問您<br><b>第 5 題：要放基金會的 Facebook 連結嗎？</b></span><em>點我回答</em></button><details class="more"><summary>看詳細說明</summary><div class="det"><ul><li>基金會地址、電話、Email</li><li>線上諮詢表單</li><li>Facebook 連結<span class="tag ext">外部連結</span></li><li>泌尿部門診聯絡方式<span class="tag">新增</span></li><li>交通資訊<span class="tag">新增</span></li></ul><div class="src"><span class="sh">看泌尿部網站上的內容：</span><br><a href="https://urology.hosp.ncku.edu.tw/p/412-1088-23731.php">聯絡我們</a><br><a href="https://urology.hosp.ncku.edu.tw/p/405-1088-258470,c30064.php">交通資訊</a><br><a href="https://www.facebook.com/profile.php?id=100010470218413">鳳凰泌尿基金會 Facebook</a></div></div></details></section>
-<section class="br"><h3><span class="no">11、12</span>醫療團隊<i class="tag q0">架構圖沒有</i></h3><ul class="kids"><li><span>分成 4 組，共 31 位</span><i class="tag adj">調整</i></li><li><span>主治醫師 19 位</span></li><li><span>住院醫師 6 位</span></li><li><span>手術專責護理師 3 位</span></li><li><span>病房專科護理師 3 位</span></li><li><span>成員介紹</span><small>每人一頁</small></li></ul><button type="button" class="askb" data-go="4"><span>想請問您<br><b>第 4 題：要放醫師和護理師的大頭照嗎？</b></span><em>點我回答</em></button><details class="more"><summary>看詳細說明</summary><div class="det"><p class="sub">11 醫療團隊</p><div class="orig nl">您之前提供的架構圖沒有 11、12 頁，報價單有列</div><ul><li>照泌尿部網站的分法，分成 4 組，共 31 位<span class="tag adj">調整</span></li><li>主治醫師 19 位、住院醫師 6 位、手術專責護理師 3 位、病房專科護理師 3 位</li></ul><div class="orig">原本規劃：分主治醫師、住院醫師、專科護理師 3 組，共 32 位</div><div class="src"><span class="sh">看泌尿部網站上的內容：</span><br><a href="https://urology.hosp.ncku.edu.tw/p/412-1088-29601.php">主治醫師</a><br><a href="https://urology.hosp.ncku.edu.tw/p/412-1088-29862.php">住院醫師</a><br><a href="https://urology.hosp.ncku.edu.tw/p/412-1088-29963.php">手術專責護理師</a><br><a href="https://urology.hosp.ncku.edu.tw/p/412-1088-29962.php">病房專科護理師</a></div><p class="sub">12 成員介紹</p><ul><li>每位成員一頁，主治醫師的資料比較多</li><li>主治醫師：姓名、職稱、學歷、專長</li><li>住院醫師、護理師：姓名、職稱、學歷</li><li>重要經歷（所有成員都有）<span class="tag">新增</span></li><li>掛號連結（主治醫師，連到成大醫院掛號）<span class="tag ext">外部連結</span></li><li>成大研究成果連結（主治醫師，連到 Research NCKU，有 2 位目前沒有）<span class="tag">新增</span><span class="tag ext">外部連結</span></li></ul><div class="orig">原本規劃：每位成員都有姓名、職稱、專長領域、學歷、掛號連結。泌尿部網站上，住院醫師和護理師沒有專長和掛號連結。</div><div class="src"><span class="sh">看泌尿部網站上的內容：</span><br><a href="https://urology.hosp.ncku.edu.tw/p/405-1088-257507,c29601.php">主治醫師範例：蔡育賢</a><br><a href="https://urology.hosp.ncku.edu.tw/p/405-1088-257946,c29862.php">住院醫師範例：徐上媛</a><br><a href="https://urology.hosp.ncku.edu.tw/p/405-1088-258107,c29963.php">手術專責護理師範例：陸筱筑</a><br><a href="https://urology.hosp.ncku.edu.tw/p/405-1088-258103,c29962.php">病房專科護理師範例：陳安貞</a></div></div></details></section>
-<section class="br"><h3><span class="no">13</span>檢查室簡介<i class="tag q0">架構圖沒有</i></h3><ul class="kids"><li><span>尿路動態檢查室</span></li><li><span>攝護腺超音波檢查室</span></li><li><span>膀胱內視鏡檢查</span></li><li><span>體外震波碎石治療室</span></li><li><span>低能量震波治療</span></li></ul><details class="more"><summary>看詳細說明</summary><div class="det"><div class="orig nl">您之前提供的架構圖沒有這一頁，報價單有列</div><ul><li>5 間檢查室：尿路動態檢查室、攝護腺超音波檢查室、膀胱內視鏡檢查、體外震波碎石治療室、低能量震波治療</li></ul><div class="src"><span class="sh">看泌尿部網站上的內容：</span><br><a href="https://urology.hosp.ncku.edu.tw/p/412-1088-29968.php">檢查室簡介</a></div></div></details></section>
+<section class="br home"><h3>首頁</h3></section>
+<section class="br"><h3>本會簡介</h3><ul class="kids"><li><span>董事長的話</span></li><li><span>歷史沿革</span></li><li><span>組織章程</span></li><li><span>董事名錄</span></li><li><span>秘書處</span><i class="tag">這次加進來</i></li></ul><button type="button" class="askb" data-go="1"><span>想請問您<br><b>第 1 題：董事長的話，手邊有嗎？</b></span><em>點我回答</em></button><button type="button" class="askb" data-go="2"><span>想請問您<br><b>第 2 題：歷史沿革、組織章程，手邊有嗎？</b></span><em>點我回答</em></button><details class="more"><summary>看泌尿部網站上現在的內容</summary><div class="det"><div class="src"><a href="https://urology.hosp.ncku.edu.tw/p/405-1088-258545,c30070.php">鳳凰泌尿基金會簡介</a></div></div></details></section>
+<section class="br"><h3>最新消息</h3><ul class="kids"><li><span>最新公告</span></li><li><span>活動資訊</span></li><li><span>媒體報導</span><i class="tag">這次加進來</i></li></ul><details class="more"><summary>看泌尿部網站上現在的內容</summary><div class="det"><div class="src"><a href="https://urology.hosp.ncku.edu.tw/p/403-1088-251-1.php">最新消息</a></div></div></details></section>
+<section class="br"><h3>活動紀錄<span class="to">活動照片和相簿</span></h3><details class="more"><summary>看泌尿部網站上現在的內容</summary><div class="det"><div class="src"><a href="https://urology.hosp.ncku.edu.tw/p/412-1088-31639.php">活動照片</a></div></div></details></section>
+<section class="br"><h3>民眾衛教</h3><ul class="kids"><li><span>健康專欄</span><small>衛教文章</small></li><li><span>衛教專書</span><small>鳳凰醫訊的文章</small></li><li><span>衛教影音</span><small>衛教影片</small></li></ul><details class="more"><summary>看泌尿部網站上現在的內容</summary><div class="det"><div class="src"><a href="https://urology.hosp.ncku.edu.tw/p/412-1088-23730.php">衛教園地</a><a href="https://urology.hosp.ncku.edu.tw/p/403-1088-256-1.php">影片專區</a><a href="https://urology.hosp.ncku.edu.tw/p/404-1088-258540.php">鳳凰醫訊</a></div></div></details></section>
+<section class="br"><h3>研究獎助學金</h3><ul class="kids"><li><span>申請辦法</span></li><li><span>住院醫師論文獎助金申請書</span></li><li><span>醫學院學生獎學金申請書</span></li><li><span>楊金城紀念泌尿科研究獎助學金獲獎名單</span></li></ul><details class="more"><summary>看泌尿部網站上現在的內容</summary><div class="det"><div class="src"><a href="https://urology.hosp.ncku.edu.tw/p/405-1088-258541,c30070.php">楊金城紀念泌尿科學研究獎助學金</a></div></div></details></section>
+<section class="br"><h3>捐款支持</h3><ul class="kids"><li><span>捐款辦法</span><small>捐款帳戶、匯款說明</small></li><li><span>感謝名錄</span><i class="tag">這次加進來</i></li></ul><details class="more"><summary>看泌尿部網站上現在的內容</summary><div class="det"><div class="src"><a href="https://urology.hosp.ncku.edu.tw/p/405-1088-258545,c30070.php">捐款資訊</a></div></div></details></section>
+<section class="br"><h3>聯絡我們<span class="to">地址、電話、Email</span></h3><button type="button" class="askb" data-go="3"><span>想請問您<br><b>第 3 題：要放哪個地址、電話、Email？</b></span><em>點我回答</em></button><details class="more"><summary>看泌尿部網站上現在的內容</summary><div class="det"><div class="src"><a href="https://urology.hosp.ncku.edu.tw/p/412-1088-23731.php">聯絡我們</a></div></div></details></section>
+<section class="br"><h3>社群與資源<span class="to">點了會開到其他網站</span></h3><ul class="kids"><li><span>醫療院所</span><small>成大泌尿部網站、成大醫院網路掛號、泌尿部科部介紹</small></li><li><span>合作單位</span><small>台灣泌尿科醫學會、醫學會衛教手冊</small></li><li><span>社群平台</span><small>基金會 Facebook</small></li></ul><button type="button" class="askb" data-go="5"><span>想請問您<br><b>第 4 題：要放基金會的 Facebook 連結嗎？</b></span><em>點我回答</em></button><details class="more"><summary>看會連到哪些網站</summary><div class="det"><div class="src"><a href="https://urology.hosp.ncku.edu.tw/index.php">成大泌尿部網站</a><a href="https://urology.hosp.ncku.edu.tw/p/412-1088-29579.php">泌尿部科部介紹</a><a href="https://tandem.hosp.ncku.edu.tw/Tandem/">成大醫院網路掛號</a><a href="http://www.tua.org.tw/tua/index.php/tw/">台灣泌尿科醫學會</a><a href="https://www.tua.org.tw/tua/tw/download/publications">醫學會衛教手冊</a><a href="https://www.facebook.com/profile.php?id=100010470218413">基金會 Facebook</a></div></div></details></section>
 </div>
-<div class="card"><b>這次不包含的部分</b><ul><li><b>舊的鳳凰醫訊 PDF</b>：如合約所寫，不含轉成網頁文章。</li><li><b>泌尿部自己的介紹</b>：例如科部歷史、歷任總醫師、教學訓練、研究成果，新網站只放連結，連到泌尿部網站，請參考「08 相關資源」的規劃。</li></ul><p class="muted" style="margin-bottom:0">人員有異動，或之後想補充內容，網站完成後基金會都可以自己在後台更新。</p></div>
+<div class="card"><b>這次不包含的部分</b><ul><li><b>舊的鳳凰醫訊 PDF</b>：如合約所寫，不含轉成網頁文章。</li><li><b>泌尿部自己的介紹</b>：例如科部歷史、歷任總醫師、教學訓練、研究成果，新網站只放連結，連到泌尿部網站，放在「社群與資源」。</li></ul><p class="muted" style="margin-bottom:0">人員有異動，或之後想補充內容，網站完成後基金會都可以自己在後台更新。</p></div>
 
-<h2>想請您確認的 5 個問題</h2>
+<h2>想請您確認的 4 個問題</h2>
 <p class="muted">有的資料，之後直接傳到 LINE 群組就可以；沒有也沒關係，網站完成後基金會可以自己補上。</p>
 
 <div class="card q" data-q="1">
@@ -169,16 +163,8 @@ button{font-size:20px;} .steps li{margin:10px 0;}
 <button type="button" class="back" hidden>↑ 回到剛才看的地方</button>
 </div>
 
-<div class="card q" data-q="4">
-<div class="t">4. 醫療團隊的介紹，要放醫師和護理師的大頭照嗎？</div>
-<label class="opt"><input type="radio" name="q4" value="要，照片會再提供">要，照片會再提供</label>
-<label class="opt"><input type="radio" name="q4" value="不要">不要</label>
-<div class="err">請選一個答案</div>
-<button type="button" class="back" hidden>↑ 回到剛才看的地方</button>
-</div>
-
 <div class="card q" data-q="5">
-<div class="t">5. 泌尿部網站首頁有連到「鳳凰泌尿基金會」的 Facebook，新網站也放這個連結嗎？</div>
+<div class="t">4. 泌尿部網站首頁有連到「鳳凰泌尿基金會」的 Facebook，新網站也放這個連結嗎？</div>
 <div class="note">facebook.com/profile.php?id=100010470218413</div>
 <label class="opt"><input type="radio" name="q5" value="要，就用這個">要，就用這個</label>
 <label class="opt"><input type="radio" name="q5" value="other">要，但換成別的網址</label>
@@ -231,7 +217,7 @@ document.querySelectorAll('.q').forEach(c=>c.addEventListener('input',()=>{c.cla
 function today(){const d=new Date();return d.getFullYear()+'/'+(d.getMonth()+1)+'/'+d.getDate();}
 $('gen').addEventListener('click',()=>{
   const bad=[];
-  ['1','2','4','5','6'].forEach(n=>{if(!val('q'+n))bad.push(n);});
+  ['1','2','5','6'].forEach(n=>{if(!val('q'+n))bad.push(n);});
   const addr=$('addr').value.trim(),tel=$('tel').value.trim(),mail=$('mail').value.trim();
   if(!addr&&!tel&&!mail)bad.push('3');
   if(val('q5')==='other'&&!$('fbOther').value.trim())bad.push('5');
@@ -245,8 +231,7 @@ $('gen').addEventListener('click',()=>{
   '1. 董事長的話：'+val('q1'),
   '2. 歷史沿革、組織章程：'+val('q2'),
   '3. 網站聯絡方式','　地址：'+(addr||'（不放）'),'　電話：'+(tel||'（不放）'),'　Email：'+(mail||'（不放）'),
-  '4. 醫療團隊大頭照：'+val('q4'),
-  '5. Facebook 連結：'+fb,'',
+  '4. Facebook 連結：'+fb,'',
   '網站頁面與內容：'+fin,
   '回覆人：'+($('who').value.trim()||'—')+'　'+today()].join('\n');
   $('outText').value=t;$('out').style.display='block';$('ok').textContent='';
@@ -279,18 +264,18 @@ function answered(n){
 }
 let next=1;
 function refresh(){
-  const left=[1,2,3,4,5].filter(n=>!answered(n));
+  const left=[1,2,3,5].filter(n=>!answered(n));
   document.querySelectorAll('.askb').forEach(b=>{const d=answered(+b.dataset.go);b.classList.toggle('done',d);b.querySelector('em').textContent=d?'已回答':'點我回答';});
-  if(left.length){next=left[0];$('barT').textContent='還有 '+left.length+' 題沒回答';$('barB').textContent='去第 '+next+' 題';}
+  if(left.length){next=left[0];$('barT').textContent='還有 '+left.length+' 題沒回答';$('barB').textContent='去第 '+({1:1,2:2,3:3,5:4})[next]+' 題';}
   else if(!answered(6)){next=6;$('barT').textContent='只剩最後確認';$('barB').textContent='去確認';}
   else{next=0;$('barT').textContent='都填好了';$('barB').textContent='產生回覆文字';}
 }
 $('barB').addEventListener('click',()=>{if(next){document.querySelectorAll('.back').forEach(x=>x.hidden=true);go(next);}else $('gen').click();});
 $('gen').addEventListener('click',()=>{if($('out').style.display==='block'&&!document.querySelector('.q.bad'))$('bar').classList.add('hide');});
 const KEY='phoenix-confirm',ids=['addr','tel','mail','fbOther','adjust','who'];
-function save(){try{const o={};[1,2,4,5,6].forEach(n=>o['q'+n]=val('q'+n));ids.forEach(i=>o[i]=$(i).value);localStorage.setItem(KEY,JSON.stringify(o));}catch(e){}}
+function save(){try{const o={};[1,2,5,6].forEach(n=>o['q'+n]=val('q'+n));ids.forEach(i=>o[i]=$(i).value);localStorage.setItem(KEY,JSON.stringify(o));}catch(e){}}
 try{const o=JSON.parse(localStorage.getItem(KEY)||'{}');ids.forEach(i=>{if(o[i])$(i).value=o[i];});
-  [1,2,4,5,6].forEach(n=>document.querySelectorAll('input[name="q'+n+'"]').forEach(r=>{if(o['q'+n]&&r.value===o['q'+n]){r.checked=true;r.dispatchEvent(new Event('change'));}}));}catch(e){}
+  [1,2,5,6].forEach(n=>document.querySelectorAll('input[name="q'+n+'"]').forEach(r=>{if(o['q'+n]&&r.value===o['q'+n]){r.checked=true;r.dispatchEvent(new Event('change'));}}));}catch(e){}
 ['input','change'].forEach(ev=>document.addEventListener(ev,e=>{if(e.target.id==='outText')return;save();$('out').style.display='none';$('bar').classList.remove('hide');refresh();}));
 document.addEventListener('focusin',e=>{if(e.target.matches('input:not([type=radio]),textarea'))$('bar').classList.add('hide');});
 document.addEventListener('focusout',e=>{if(e.target.id!=='outText'&&$('out').style.display!=='block')$('bar').classList.remove('hide');});
