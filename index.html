@@ -89,13 +89,20 @@ button{font-size:20px;} .steps li{margin:10px 0;}
 .back[hidden]{display:none;}
 .flash{animation:fl 1.8s ease-out;} @keyframes fl{0%,50%{box-shadow:0 0 0 5px #F2A65A;}100%{box-shadow:0 0 0 5px transparent;}}
 .to{display:block;font-size:17px;font-weight:400;color:#5b3a12;} .diff p{margin:10px 0 0;font-size:18px;} .dl{display:inline-block;background:#E3F0F2;color:#0F5C6E;border-radius:6px;padding:1px 9px;margin-right:8px;}
-.big{display:none;}
+
 .bar{position:fixed;left:0;right:0;bottom:0;background:#0F5C6E;color:#fff;z-index:9;padding:10px 16px calc(10px + env(safe-area-inset-bottom));}
 .bar div{max-width:608px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:19px;font-weight:600;}
 .bar button{width:auto;flex:none;background:#fff;color:#0F5C6E;font-size:19px;padding:10px 16px;}
 .bar.hide{display:none;}
 .card.q{scroll-margin-top:12px;}
-@media(min-width:1200px){.big{display:block;position:relative;left:50%;transform:translateX(-50%);width:min(1500px,calc(100vw - 48px));margin:14px 0 26px;text-align:center;color:#0F5C6E;}.big img{width:100%;display:block;background:#fff;border:1px solid var(--line);border-radius:10px;}}
+.pic{display:block;width:100%;padding:0;background:#fff;border:2px solid #2A8090;border-radius:10px;overflow:hidden;margin:12px 0 18px;}
+.pic img{display:block;width:100%;aspect-ratio:1600/750;object-fit:cover;object-position:top;}
+.pic span{display:block;background:#E3F0F2;color:#0F5C6E;padding:10px;font-size:19px;}
+.zoom{position:fixed;inset:0;background:#fff;z-index:20;display:flex;flex-direction:column;} .zoom[hidden]{display:none;}
+.zt{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#0F5C6E;color:#fff;padding:10px 14px;font-size:18px;} .zt button{width:auto;flex:none;background:#fff;color:#0F5C6E;font-size:19px;padding:10px 16px;}
+.zb{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;} .zb img{display:block;width:1600px;max-width:none;margin:0 auto;}
+@media(min-width:720px){.pic{position:relative;left:50%;transform:translateX(-50%);width:min(1400px,calc(100vw - 40px));}}
+@media(min-width:1600px){.zb img{width:100%;}}
 </style>
 </head>
 <body>
@@ -105,18 +112,18 @@ button{font-size:20px;} .steps li{margin:10px 0;}
 <p class="muted">2026 年 12 月 24 日更新</p>
 
 <p>楊秘書您好：</p>
-<p>這是網站的規劃，麻煩您幫我們看一下，只要三個步驟：</p>
+<p>這是照您之前提供的架構圖整理的，名稱都用您原本的名稱。</p>
+<button type="button" class="pic" id="pic"><img src="tree.png" alt="網站架構圖，點了可以放大"><span>🔍 點圖片放大看</span></button>
+<p>麻煩您幫我們看一下，只要三個步驟：</p>
 <ol class="steps">
-<li>看看下面的<b>網站架構圖</b></li>
+<li>看看<b>網站架構圖</b></li>
 <li>回答 <b>4 個問題</b></li>
 <li>按按鈕產生一段文字，<b>複製貼到 LINE 群組</b></li>
 </ol>
 <button type="button" class="secondary" data-go="1">先回答問題，直接到第 1 題</button>
 
-<h2>網站架構圖</h2>
-<p>照您之前提供的架構圖整理，名稱都用您原本的名稱。</p>
+<h2>一項一項看</h2>
 <div class="card diff"><b>跟昨天的版本不一樣的地方</b><p><b class="dl">名稱</b>都改用您架構圖上的名稱，例如「泌尿醫訊」改成「民眾衛教」。</p><p><b class="dl">加進來</b>秘書處、媒體報導、感謝名錄。您的架構圖有，昨天的版本沒有。</p><p><b class="dl">先拿掉</b>醫療團隊、檢查室簡介、專業醫訊、線上申請表單等。您的架構圖沒有，但報價單有列，之後再跟您討論。</p></div>
-<a class="big" href="tree.png"><img src="tree.png" loading="lazy" alt="網站架構圖"><span>點圖片可以放大</span></a>
 <div class="tree">
 <section class="br home"><h3>首頁</h3></section>
 <section class="br"><h3>本會簡介</h3><ul class="kids"><li><span>董事長的話</span></li><li><span>歷史沿革</span></li><li><span>組織章程</span></li><li><span>董事名錄</span></li><li><span>秘書處</span><i class="tag">這次加進來</i></li></ul><button type="button" class="askb" data-go="1"><span>想請問您<br><b>第 1 題：董事長的話，手邊有嗎？</b></span><em>點我回答</em></button><button type="button" class="askb" data-go="2"><span>想請問您<br><b>第 2 題：歷史沿革、組織章程，手邊有嗎？</b></span><em>點我回答</em></button><details class="more"><summary>看泌尿部網站上現在的內容</summary><div class="det"><div class="src"><a href="https://urology.hosp.ncku.edu.tw/p/405-1088-258545,c30070.php">鳳凰泌尿基金會簡介</a></div></div></details></section>
@@ -207,6 +214,7 @@ button{font-size:20px;} .steps li{margin:10px 0;}
 </div>
 
 </div>
+<div class="zoom" id="zoom" hidden><div class="zt"><span>左右滑動，可以看整張圖</span><button type="button" id="zoomX">✕ 關閉</button></div><div class="zb" id="zoomB"><img src="tree.png" alt="網站架構圖"></div></div>
 <div class="bar" id="bar"><div><span id="barT"></span><button type="button" id="barB"></button></div></div>
 <script>
 const $=id=>document.getElementById(id);
@@ -280,6 +288,12 @@ try{const o=JSON.parse(localStorage.getItem(KEY)||'{}');ids.forEach(i=>{if(o[i])
 document.addEventListener('focusin',e=>{if(e.target.matches('input:not([type=radio]),textarea'))$('bar').classList.add('hide');});
 document.addEventListener('focusout',e=>{if(e.target.id!=='outText'&&$('out').style.display!=='block')$('bar').classList.remove('hide');});
 refresh();
+// 點圖放大
+function zoomOff(){$('zoom').hidden=true;document.body.style.overflow='';}
+$('pic').addEventListener('click',()=>{$('zoom').hidden=false;document.body.style.overflow='hidden';$('zoomB').scrollTo(0,0);history.pushState({z:1},'');});
+$('zoomX').addEventListener('click',()=>history.back());
+window.addEventListener('popstate',zoomOff);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('zoom').hidden)history.back();});
 </script>
 </body>
 </html>
