@@ -104,6 +104,7 @@ button{font-size:20px;} .steps li{margin:10px 0;}
 @media(min-width:720px){.pic{position:relative;left:50%;transform:translateX(-50%);width:min(1400px,calc(100vw - 40px));}}
 @media(min-width:1600px){.zb img{width:100%;}}
 .gp{font-size:20px;margin:22px 0 6px;color:#A0461A;font-weight:600;} .out a{color:#185FA5;text-decoration:underline;} .out li{margin:8px 0;}
+.figbox{background:#F4F8F9;border-radius:8px;padding:12px;margin:10px 0 14px;font-size:18px;} .figbox p{margin:6px 0 10px;} .cmp{display:grid;gap:14px;} .cmp b{display:block;font-size:17px;color:#0F5C6E;margin-bottom:6px;} .cmp img{display:block;width:100%;border:1px solid #b9c4c8;background:#fff;padding:6px;box-sizing:border-box;} .cmp .msg{background:#fff;border:1px solid #b9c4c8;border-radius:8px;padding:10px 12px;font-size:17px;line-height:1.65;} .cmp small{color:#555;font-size:15px;} @media(min-width:620px){.cmp{grid-template-columns:1fr 1fr;}}
 .other{display:none;margin:4px 0 8px;} .other.on{display:block;}
 </style>
 </head>
@@ -111,11 +112,11 @@ button{font-size:20px;} .steps li{margin:10px 0;}
 <div class="wrap">
 
 <h1>鳳凰泌尿基金會官方網站<br>網站內容確認</h1>
-<p class="muted">2026 年 12 月 24 日更新</p>
+<p class="muted">第 2 版（V2）　2026 年 12 月 24 日</p>
 
 <p>楊秘書您好：</p>
 <p>這是照您之前提供的架構圖整理的，名稱都用您原本的名稱。</p>
-<button type="button" class="pic" id="pic"><img src="tree.png?v=4" alt="網站架構圖，點了可以放大"><span>🔍 點圖片放大看</span></button>
+<button type="button" class="pic" id="pic"><img src="tree.png?v=2" alt="網站架構圖，點了可以放大"><span>🔍 點圖片放大看</span></button>
 <p>麻煩您幫我們看一下，只要三個步驟：</p>
 <ol class="steps">
 <li>看看<b>網站架構圖</b></li>
@@ -125,7 +126,7 @@ button{font-size:20px;} .steps li{margin:10px 0;}
 <button type="button" class="secondary" data-go="1">先回答問題，直接到第 1 題</button>
 
 <h2>一項一項看</h2>
-<div class="card diff"><b>跟昨天的版本不一樣的地方</b><p><b class="dl">名稱</b>都改用您架構圖上的名稱，例如「泌尿醫訊」改成「民眾衛教」，「專業醫訊」改成「衛教專書（醫訊）」。</p><p><b class="dl">加進來</b>秘書處、媒體報導、感謝名錄。您的架構圖有，昨天的版本沒有。</p><p><b class="dl">改成連結</b>醫療團隊、檢查室簡介。您的架構圖沒有，會連到泌尿部網站上原本的頁面。</p><p><b class="dl">先拿掉</b>線上諮詢表單、捐款聯繫表單。您的架構圖沒有，但報價單有列，之後再跟您討論。</p></div>
+<div class="card diff"><b>跟 V1（12 月 23 日給您的版本）不一樣的地方</b><p><b class="dl">名稱</b>都改用您架構圖上的名稱，例如「泌尿醫訊」改成「民眾衛教」，「專業醫訊」改成「衛教專書（醫訊）」。</p><p><b class="dl">加進來</b>秘書處、媒體報導、感謝名錄。您的架構圖有，V1 沒有。</p><p><b class="dl">改成連結</b>醫療團隊、檢查室簡介。您的架構圖沒有，會連到泌尿部網站上原本的頁面。</p><p><b class="dl">先拿掉</b>線上諮詢表單、捐款聯繫表單。您的架構圖沒有，但報價單有列，之後再跟您討論。<br>基金會回顧影片、基金會宗旨與業務、交通資訊、泌尿部門診聯絡方式。這些是 V1 多加的，您的架構圖沒有。</p></div>
 <div class="tree">
 <section class="br home"><h3>首頁</h3><ul class="kids"><li><span>主視覺大圖</span></li><li><span>兩個入口</span><small>我是民眾、我是醫療專業人員</small></li><li><span>最新消息</span></li><li><span>常用功能按鈕</span><small>例如線上掛號、捐款</small></li><li><span>節日提醒</span><small>三八婦女節、八八節、59 無酒日、重陽節</small></li></ul><button type="button" class="askb" data-go="1"><span>想請問您<br><b>第 1 題：首頁放這些，可以嗎？</b></span><em>點我回答</em></button></section>
 <section class="br"><h3>本會簡介</h3><ul class="kids"><li><span>董事長的話</span></li><li><span>歷史沿革</span></li><li><span>組織章程</span></li><li><span>董事名錄</span></li><li><span>秘書處</span><i class="tag">這次加進來</i></li></ul><button type="button" class="askb" data-go="2"><span>想請問您<br><b>第 2 題：請提供「董事長的話」的內容</b></span><em>點我回答</em></button><button type="button" class="askb" data-go="3"><span>想請問您<br><b>第 3 題：請提供「歷史沿革」的內容</b></span><em>點我回答</em></button><button type="button" class="askb" data-go="4"><span>想請問您<br><b>第 4 題：請提供「組織章程」的內容</b></span><em>點我回答</em></button><button type="button" class="askb" data-go="5"><span>想請問您<br><b>第 5 題：請提供「秘書處」的內容</b></span><em>點我回答</em></button><details class="more"><summary>看泌尿部網站上現在的內容</summary><div class="det"><div class="src"><a href="https://urology.hosp.ncku.edu.tw/p/405-1088-258545,c30070.php">鳳凰泌尿基金會簡介</a></div></div></details></section>
@@ -204,7 +205,9 @@ button{font-size:20px;} .steps li{margin:10px 0;}
 <h3 class="gp">現在是檔案，要不要改成網頁</h3>
 <div class="card q" data-q="7">
 <div class="t">7. 「研究獎助學金」這 4 項，哪些要改成網頁？</div>
-<div class="note">現在都是 PDF 檔案。要改成網頁的請打勾，可以勾很多項，我們會照檔案裡的內容製作。<br>申請書改成網頁後，申請人可以直接在網站上填寫。簽名和證件影本怎麼收，之後再跟您確認。</div>
+<div class="note">現在都是 PDF 檔案。要改成網頁的請打勾，可以勾很多項，我們會照檔案裡的內容製作。</div>
+<div class="figbox"><b>兩份申請書改成網頁的差別</b><p>申請人直接在網站上填寫，基金會收到的是一則文字訊息。內容一樣，但不會排成原本的表格。</p><div class="cmp"><div><b>現在：申請人填表格</b><img src="form.png?v=2" alt="現在的住院醫師論文獎助金申請書表格"></div>
+<div><b>改成網頁後：收到文字訊息</b><div class="msg">住院醫師論文獎助金申請<br>申請人姓名：王小明<br>就職醫院：○○醫院<br>住院醫師：第 3 年<br>論文題目：○○○○○○<br>類別：臨床<br>刊登雜誌：○○○○<br>SCI：是（Impact Factor：2.5）<br>發表時間：2026 年 9 月 1 日</div><small>這是舉例，不是真的資料</small></div></div><p>簽名和證件影本怎麼收，之後再跟您確認。</p></div>
 <label class="opt"><input type="checkbox" name="q7" value="申請辦法">申請辦法</label>
 <label class="opt"><input type="checkbox" name="q7" value="住院醫師論文獎助金申請書">住院醫師論文獎助金申請書</label>
 <label class="opt"><input type="checkbox" name="q7" value="醫學院學生獎學金申請書">醫學院學生獎學金申請書</label>
@@ -280,7 +283,7 @@ button{font-size:20px;} .steps li{margin:10px 0;}
 </div>
 
 </div>
-<div class="zoom" id="zoom" hidden><div class="zt"><span>左右滑動，可以看整張圖</span><button type="button" id="zoomX">✕ 關閉</button></div><div class="zb" id="zoomB"><img src="tree.png?v=4" alt="網站架構圖"></div></div>
+<div class="zoom" id="zoom" hidden><div class="zt"><span>左右滑動，可以看整張圖</span><button type="button" id="zoomX">✕ 關閉</button></div><div class="zb" id="zoomB"><img src="tree.png?v=2" alt="網站架構圖"></div></div>
 <div class="bar" id="bar"><div><span id="barT"></span><button type="button" id="barB"></button></div></div>
 <script>
 const TITLES=["首頁內容", "董事長的話", "歷史沿革", "組織章程", "秘書處", "媒體報導", "研究獎助學金", "感謝名錄", "聯絡資料", "Facebook 連結"];
@@ -324,7 +327,7 @@ $('gen').addEventListener('click',()=>{
   ALL.forEach(n=>box(n).classList.toggle('bad',bad.includes(n)));
   if(bad.length){$('genErr').style.display='block';go(bad[0]);return;}
   const d=new Date();
-  $('outText').value=['【鳳凰泌尿基金會網站 內容確認回覆】','',...TITLES.map((t,i)=>(i+1)+'. '+t+'：'+reply(i+1)),'','網站頁面與內容：'+reply(FIN),
+  $('outText').value=['【鳳凰泌尿基金會網站 內容確認回覆 V2】','',...TITLES.map((t,i)=>(i+1)+'. '+t+'：'+reply(i+1)),'','網站頁面與內容：'+reply(FIN),
     '回覆人：'+($('who').value.trim()||'—')+'　'+d.getFullYear()+'/'+(d.getMonth()+1)+'/'+d.getDate()].join('\n');
   $('genErr').style.display='none';$('out').style.display='block';$('ok').textContent='';$('bar').classList.add('hide');$('out').scrollIntoView({block:'start'});
 });
